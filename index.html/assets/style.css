@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0c0c0c;
+    color: #fff;
+}
+
+/* CENTER LAYOUT */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    display: flex;
+    width: 900px;
+    height: 500px;
+    background: #0d0d0d;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 50px rgba(255, 0, 0, 0.25);
+}
+
+/* LEFT IMAGE */
+.login-left {
+    width: 50%;
+    background: url('https://i.ytimg.com/vi/5PpqOpXARE4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCMMOSMs-oZKg3yEWmDLXpDeha0Vw') no-repeat center center;
+    background-size: cover;
+    filter: brightness(0.9);
+}
+
+/* RIGHT PANEL */
+.login-right {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-right input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #333;
+    border-radius: 7px;
+    background: #161616;
+    color: white;
+    font-size: 15px;
+}
+
+.login-right button {
+    width: 100%;
+    padding: 14px;
+    font-size: 17px;
+    background: linear-gradient(to right, #a00000, #ff0000);
+    border: none;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff0000;
+}
+
+.login-right a {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #777;
+    text-decoration: none;
+}

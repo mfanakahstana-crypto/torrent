@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EA TORRENT - Admin Sign Up</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #0c0c0c;
+        color: white;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        padding: 10px;
+    }
+
+    .signup-box {
+        display: flex;
+        width: 900px;
+        height: 500px;
+        background: #0d0d0d;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 0 50px rgba(255, 0, 0, 0.25);
+    }
+
+    .left-image {
+        width: 50%;
+        background: url('https://i.ytimg.com/vi/5PpqOpXARE4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCMMOSMs-oZKg3yEWmDLXpDeha0Vw')
+        no-repeat center center;
+        background-size: cover;
+        filter: brightness(0.9);
+    }
+
+    .right {
+        width: 50%;
+        padding: 40px;
+        overflow-y: auto;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 30px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    p {
+        text-align: center;
+        color: #bbb;
+        margin-bottom: 15px;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 7px;
+        border: 1px solid #333;
+        background: #161616;
+        color: white;
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        font-size: 17px;
+        border: none;
+        border-radius: 7px;
+        cursor: pointer;
+        background: linear-gradient(to right, #a00000, #ff0000);
+        color: white;
+        box-shadow: 0 0 15px #ff0000;
+        transition: 0.3s;
+        margin-top: 10px;
+    }
+
+    .message {
+        margin-top: 10px;
+        padding: 10px;
+        text-align: center;
+        border-radius: 7px;
+        background: rgba(255,0,0,0.15);
+        display: none;
+    }
+
+    a {
+        display: block;
+        margin-top: 15px;
+        text-align: center;
+        font-size: 13px;
+        color: #888;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: white;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="signup-box">
+
+        <div class="left-image"></div>
+
+        <div class="right">
+            <h1>EA TORRENT</h1>
+            <p>Admin Registration</p>
+
+            <form id="signupForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="Display Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="text" placeholder="Instagram Link">
+                <input type="text" placeholder="TikTok Link">
+                <input type="text" placeholder="Telegram Link">
+                <input type="text" placeholder="Contact Number" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <div class="message" id="pendingMsg">
+                Your account has been submitted and is <b>PENDING APPROVAL</b>.
+            </div>
+
+            <a href="index.html">Already have an account? Login</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+document.getElementById("signupForm").addEventListener("submit", function(event){
+    event.preventDefault();
+    document.getElementById("pendingMsg").style.display = "block";
+});
+</script>
+
+</body>
+</html>
